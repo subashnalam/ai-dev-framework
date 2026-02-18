@@ -1,0 +1,28 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (if anyone wraps scripts in Node tooling)
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Archives inside any .ai/ that gets committed alongside the framework
+.ai/archives/
+
+# Secrets — never commit these
+*.pem
+*.key
+.env.local
+.env.*.local
